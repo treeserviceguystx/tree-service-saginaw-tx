@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://treeserviceguystx.github.io/tree-service-saginaw-tx/sitemap.xml
